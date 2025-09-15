@@ -1,0 +1,19 @@
+blind day:
+- each player talks for 60 seconds, without challenge.
+
+blind night:
+- Churchill places his treaty on one player.
+- Chaplin prevents one player from changing DNA and being bought by Blanco.
+- Mafias wake up and consult for 180 minutes.
+
+normal day:
+- each player talks for 90 seconds, and can have 2 challenges of 45 seconds.
+- after all players have talked, each one will be voted to go to the defense,
+then revote to exit the game or not.
+- if there is a player equipped with gun, they can shoot at any moment before voting starts.
+after all players have talked, the God counts for 5 seconds. if the players with real gun do
+not use it, it will fire back and kill them. side of the player who is shot with real gun
+will be exposed after they have left the deck.
+
+normal night:
+Churchill wakes up, 

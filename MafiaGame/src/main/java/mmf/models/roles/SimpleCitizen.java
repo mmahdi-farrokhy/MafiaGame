@@ -12,4 +12,9 @@ public class SimpleCitizen extends Role {
     public static SimpleCitizen getInstance() {
         return instance;
     }
+
+    @Override
+    protected String roleName() {
+        return "Simple Citizen";
+    }
 }

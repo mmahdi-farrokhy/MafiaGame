@@ -16,7 +16,12 @@ public class Juan extends Role {
         return instance;
     }
 
-//    public void defuse() {
+    @Override
+    protected String roleName() {
+        return "Juan";
+    }
+
+    //    public void defuse() {
 //        isDefused = true;
 //    }
 //

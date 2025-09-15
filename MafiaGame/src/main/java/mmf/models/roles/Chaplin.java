@@ -12,4 +12,9 @@ public class Chaplin extends Role {
     public static Chaplin getInstance() {
         return instance;
     }
+
+    @Override
+    protected String roleName() {
+        return "Chaplin";
+    }
 }

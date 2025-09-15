@@ -16,7 +16,12 @@ public class Moreno extends Role {
         return instance;
     }
 
-//    public boolean equipWithGun(Player player, boolean isReal) {
+    @Override
+    protected String roleName() {
+        return "Moreno";
+    }
+
+    //    public boolean equipWithGun(Player player, boolean isReal) {
 //        if (!hasRealGun) {
 //            return false;
 //        }

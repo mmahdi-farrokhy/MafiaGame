@@ -16,7 +16,13 @@ public class GeneralBonaparte extends Role {
         return instance;
     }
 
-//    public boolean deal(Player player) {
+    @Override
+    protected String roleName() {
+        return "General Bonaparte";
+    }
+
+
+    //    public boolean deal(Player player) {
 //        if (this.isDefused) {
 //            return false;
 //        }

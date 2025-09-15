@@ -1,7 +1,5 @@
 package mmf.models.roles;
 
-import mmf.models.Player;
-
 import static mmf.models.Side.MAFIA;
 
 public class SimpleMafia extends Role {
@@ -16,7 +14,12 @@ public class SimpleMafia extends Role {
         return instance;
     }
 
-//    public boolean shoot(Player player) {
+    @Override
+    protected String roleName() {
+        return "Simple Mafia";
+    }
+
+    //    public boolean shoot(Player player) {
 //        return player.shoot();
 //    }
 //

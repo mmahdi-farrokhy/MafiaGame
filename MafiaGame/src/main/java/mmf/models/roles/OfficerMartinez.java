@@ -12,4 +12,9 @@ public class OfficerMartinez extends Role {
     public static OfficerMartinez getInstance() {
         return instance;
     }
+
+    @Override
+    protected String roleName() {
+        return "Officer Martinez";
+    }
 }

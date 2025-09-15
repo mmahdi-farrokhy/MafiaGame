@@ -1,21 +1,25 @@
 package mmf.models;
 
+import lombok.Getter;
+import lombok.Setter;
 import mmf.models.roles.*;
+import mmf.phase.observer.PhaseObserver;
+import mmf.phase.observer.PhasePublisher;
 
-import java.util.Collections;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
+import java.util.*;
 
 import static mmf.models.Phase.BLIND_DAY;
 
-public class Deck {
+public class ElClasico implements PhasePublisher {
+    private Set<PhaseObserver> observers = new HashSet<>();
     private final List<Player> players;
+    @Getter
     private final Map<Player, Role> cards = new HashMap<>();
+    @Setter
     private Phase phase;
     private Player startingPlayer;
 
-    public Deck(List<Player> players) {
+    public ElClasico(List<Player> players) {
         this.players = players;
         Collections.shuffle(this.players);
 
@@ -36,5 +40,30 @@ public class Deck {
 
     public void setStartingPlayer(int startingPlayerSeat) {
         this.startingPlayer = players.get(startingPlayerSeat);
+    }
+
+    public void startPhase() {
+        phase.start();
+    }
+
+    public void goToNextPhase() {
+        phase.goToNextPhase();
+        phase.start();
+    }
+
+    @Override
+    public void addObserver(PhaseObserver observer) {
+        observers.add(observer);
+    }
+
+    @Override
+    public void removeObserver(PhaseObserver observer) {
+        observers.remove(observer);
+    }
+
+    @Override
+    public void notifyObservers() {
+        observers.forEach(observer ->
+                observer.onPhaseCompleted(this));
     }
 }

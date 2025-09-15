@@ -21,7 +21,12 @@ public class Churchill extends Role {
         this.treaty = treaty;
     }
 
-//    public void defuse() {
+    @Override
+    protected String roleName() {
+        return "Churchill";
+    }
+
+    //    public void defuse() {
 //        isDefused = true;
 //    }
 //

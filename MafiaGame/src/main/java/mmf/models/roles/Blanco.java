@@ -15,7 +15,12 @@ public class Blanco extends Role {
         return instance;
     }
 
-//    public boolean shoot(Player player) {
+    @Override
+    protected String roleName() {
+        return "Blanco";
+    }
+
+    //    public boolean shoot(Player player) {
 //        return player.shoot();
 //    }
 //

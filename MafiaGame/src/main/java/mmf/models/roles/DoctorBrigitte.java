@@ -16,7 +16,12 @@ public class DoctorBrigitte extends Role {
         return instance;
     }
 
-//    public boolean save(Player player, int nightNumber) {
+    @Override
+    protected String roleName() {
+        return "Doctor Brigitte";
+    }
+
+    //    public boolean save(Player player, int nightNumber) {
 //        if (isDefused) {
 //            return false;
 //        }
